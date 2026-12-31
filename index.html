@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>7 Reasons Why Over 50,000 People Are Sticking These "Weird Little Strips" on Their Phones</title>
+<meta name="description" content="They're silent, discreet, and backed by focus science. Here's why sensory strips are replacing fidget spinners, stress balls, and anxiety apps in 2025.">
+
+<!-- â•â•â• EDIT: Open Graph (social share preview) â•â•â• -->
+<meta property="og:title" content="7 Reasons Why Everyone Is Obsessed With These Sensory Strips">
+<meta property="og:description" content="Silent. Discreet. Backed by science. Here's the truth about the viral calming strips.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="YOUR_OG_IMAGE_URL">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>ðŸ§˜</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800;9..144,900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   DESIGN TOKENS
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+:root {
+  --ink: #17111f;
+  --ink-soft: #4a4257;
+  --ink-mute: #8b8499;
+  --paper: #fffdf8;
+  --paper-dim: #f6f3ec;
+  --violet: #6c4df6;
+  --violet-deep: #4a2fd6;
+  --coral: #ff5f6d;
+  --amber: #ffb020;
+  --teal: #19c8b4;
+  --radius: 20px;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Inter", -apple-system, sans-serif;
+  --shadow-soft: 0 20px 60px -20px rgba(23,17,31,.18);
+  --shadow-lift: 0 30px 80px -25px rgba(108,77,246,.35);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+::selection { background: var(--violet); color: #fff; }
+
+/* grain overlay for texture */
+body::after {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 9999;
+  opacity: .035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.wrap { max-width: 680px; margin: 0 auto; padding: 0 22px; }
+.wrap-wide { max-width: 860px; margin: 0 auto; padding: 0 22px; }
+
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   PROGRESS BAR
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+#progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+  background: linear-gradient(90deg, var(--violet), var(--coral), var(--amber));
+  z-index: 1001;
+}
+
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   ANNOUNCEMENT MARQUEE
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+.announce {
+  background: var(--ink); color: #fff; overflow: hidden;
+  font-size: 12.5px; font-weight: 600; letter-spacing: .4px;
+  padding: 9px 0; position: relative; z-index: 10;
+}
+.marquee { display: flex; width: max-content; animation: slide 28s linear infinite; }
+.marquee span { padding: 0 34px; white-space: nowrap; }
+.marquee b { color: var(--amber); }
+@keyframes slide { to { transform: translateX(-50%); } }
+
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   ARTICLE HEADER
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+.article-head { padding: 44px 0 8px; }
+.sponsor-tag {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 11px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase;
+  color: var(--violet); background: rgba(108,77,246,.09);
+  border: 1px solid rgba(108,77,246,.22);
+  padding: 6px 14px; border-radius: 100px; margin-bottom: 22px;
+}
+.sponsor-tag::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--violet); animation: blink 1.6s infinite; }
+@keyframes blink { 50% { opacity: .25; } }
+
+h1 {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(30px, 6vw, 48px);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  margin-bottom: 20px;
+}
+h1 .hl {
+  background: linear-gradient(100deg, var(--violet), var(--coral));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.dek { font-size: 18px; color: var(--ink-soft); margin-bottom: 26px; }
+
+.byline { display: flex; align-items: center; gap: 14px; padding: 18px 0; border-top: 1px solid #ece7de; border-bottom: 1px solid #ece7de; flex-wrap: wrap; }
+.avatar {
+  width: 44px; height: 44px; border-radius: 50%; flex-shrink: 0;
+  display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 15px;
+  background: linear-gradient(135deg, var(--violet), var(--coral));
+  box-shadow: 0 4px 14px rgba(108,77,246,.35);
+}
+.byline-info { font-size: 13.5px; line-height: 1.45; }
+.byline-info b { display: block; font-size: 14.5px; }
+.byline-info span { color: var(--ink-mute); }
+.read-stats { margin-left: auto; display: flex; gap: 16px; font-size: 12.5px; color: var(--ink-mute); font-weight: 600; }
+
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   MEDIA SLOTS  (swap for real images/GIFs)
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+.media {
+  position: relative; border-radius: var(--radius); overflow: hidden;
+  aspect-ratio: 16/10; margin: 26px 0;
+  box-shadow: var(--shadow-soft);
+  display: grid; place-items: center;
+  transition: transform .5s cubic-bezier(.2,.8,.2,1);
+}
+.media:hover { transform: scale(1.012); }
+.media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* CSS texture placeholders â€” each mimics a real strip texture */
+.tx-ridge  { background: linear-gradient(120deg, #7a5cff, #4a2fd6); }
+.tx-ridge::before  { content:""; position:absolute; inset:0; background: repeating-linear-gradient(90deg, rgba(255,255,255,.16) 0 6px, transparent 6px 14px); }
+.tx-dot    { background: linear-gradient(120deg, #ff5f6d, #d63a8c); }
+.tx-dot::before    { content:""; position:absolute; inset:0; background-image: radial-gradient(rgba(255,255,255,.28) 3px, transparent 3.5px); background-size: 22px 22px; }
+.tx-wave   { background: linear-gradient(120deg, #19c8b4, #0e8fa8); }
+.tx-wave::before   { content:""; position:absolute; inset:0; background: repeating-radial-gradient(circle at 50% 130%, rgba(255,255,255,.18) 0 10px, transparent 10px 26px); }
+.tx-grid   { background: linear-gradient(120deg, #ffb020, #ff7a18); }
+.tx-grid::before   { content:""; position:absolute; inset:0; background: repeating-linear-gradient(0deg, rgba(255,255,255,.14) 0 4px, transparent 4px 18px), repeating-linear-gradient(90deg, rgba(255,255,255,.14) 0 4px, transparent 4px 18px); }
+.tx-galaxy { background: linear-gradient(120deg, #2b2350, #6c4df6); }
+.tx-galaxy::before { content:""; position:absolute; inset:0; background-image: radial-gradient(rgba(255,255,255,.9) 1px, transparent 1.6px), radial-gradient(rgba(255,255,255,.5) 1.4px, transparent 2px); background-size: 34px 34px, 61px 61px; }
+.tx-lava   { background: linear-gradient(135deg, #ff3d68, #ffb020, #ff5f6d); background-size: 200% 200%; animation: lava 8s ease infinite; }
+@keyframes lava { 0%,100%{background-position:0% 50%} 50%{background-position:100% 50%} }
+
+.media-tag {
+  position: relative; z-index: 2;
+  background: rgba(15,10,25,.72); color: #fff; backdrop-filter: blur(6px);
+  font-size: 12px; font-weight: 600; letter-spacing: .3px;
+  padding: 9px 18px; border-radius: 100px; text-align: center; max-width: 82%;
+  border: 1px solid rgba(255,255,255,.18);
+}
+.media-tag b { color: var(--amber); }
+
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   INTRO + TOC
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+.intro p { font-size: 17.5px; color: var(--ink-soft); margin-bottom: 18px; }
+.intro p:first-of-type::first-letter {
+  font-family: var(--font-display); font-weight: 900; font-size: 58px;
+  float: left; line-height: .82; padding: 6px 12px 0 0; color: var(--violet);
+}
+.intro strong { color: var(--ink); }
+
+.toc { margin: 34px 0 10px; }
+.toc-label { font-size: 11px; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 12px; }
+.toc-chips { display: flex; gap: 9px; overflow-x: auto; padding-bottom: 10px; scrollbar-width: none; }
+.toc-chips::-webkit-scrollbar { display: none; }
+.chip {
+  flex-shrink: 0; font-size: 13px; font-weight: 600; text-decoration: none; color: var(--ink);
+  background: #fff; border: 1.5px solid #e8e2d8; padding: 8px 16px; border-radius: 100px;
+  transition: all .25s;
+}
+.chip:hover { border-color: var(--violet); color: var(--violet); transform: translateY(-2px); }
+.chip i { font-style: normal; color: var(--violet); font-weight: 800; margin-right: 5px; }
+
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   REASON BLOCKS
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+.reason { position: relative; padding: 58px 0 10px; }
+.reason .num {
+  font-family: var(--font-display); font-weight: 900; font-size: clamp(90px, 18vw, 150px);
+  line-height: .75; position: absolute; top: 34px; left: -14px; z-index: 0;
+  color: transparent; -webkit-text-stroke: 2px rgba(108,77,246,.28);
+  user-select: none; pointer-events: none;
+}
+.reason h2 {
+  position: relative; z-index: 1;
+  font-family: var(--font-display); font-weight: 800;
+  font-size: clamp(23px, 4.6vw, 30px); line-height: 1.22; letter-spacing: -0.01em;
+  margin: 26px 0 16px; padding-top: 34px;
+}
+.reason h2 em { font-style: normal; color: var(--violet); }
+.reason p { font-size: 16.5px; color: var(--ink-soft); margin-bottom: 15px; }
+.reason p strong { color: var(--ink); }
+
+.stat-row { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 8px; }
+.stat-pill {
+  font-size: 12.5px; font-weight: 700;
+  background: var(--paper-dim); border: 1px solid #eae4d9;
+  padding: 7px 14px; border-radius: 100px; color: var(--ink-soft);
+}
+.stat-pill b { color: var(--violet); }
+
+.pull {
+  margin: 24px 0; padding: 20px 24px; border-left: 4px solid var(--violet);
+  background: linear-gradient(90deg, rgba(108,77,246,.07), transparent);
+  border-radius: 0 14px 14px 0;
+  font-family: var(--font-display); font-weight: 600; font-size: 19px; line-height: 1.45; color: var(--ink);
+}
+
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   CTA BLOCKS
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+.cta {
+  position: relative; margin: 52px 0; border-radius: 28px; overflow: hidden;
+  background: var(--ink); color: #fff; text-align: center;
+  padding: 52px 28px 46px; box-shadow: var(--shadow-lift);
+}
+.cta::before {
+  content: ""; position: absolute; inset: -60%;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(108,77,246,.5), transparent 40%),
+    radial-gradient(circle at 80% 80%, rgba(255,95,109,.4), transparent 40%);
+  animation: drift 14s ease-in-out infinite alternate;
+}
+@keyframes drift { to { transform: rotate(12deg) scale(1.15); } }
+.cta > * { position: relative; z-index: 1; }
+.cta h3 { font-family: var(--font-display); font-weight: 800; font-size: clamp(24px, 5vw, 34px); line-height: 1.2; margin-bottom: 12px; }
+.cta p { color: rgba(255,255,255,.75); font-size: 16px; max-width: 440px; margin: 0 auto 26px; }
+
+.timer { display: inline-flex; align-items: center; gap: 10px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18); padding: 8px 18px; border-radius: 100px; font-size: 13.5px; font-weight: 700; margin-bottom: 24px; }
+.timer .t-num { font-variant-numeric: tabular-nums; color: var(--amber); font-size: 16px; letter-spacing: 1px; }
+
+.btn {
+  position: relative; display: inline-block; overflow: hidden;
+  background: linear-gradient(100deg, var(--violet), var(--coral));
+  color: #fff; text-decoration: none; font-weight: 800; font-size: 17.5px;
+  padding: 19px 46px; border-radius: 100px;
+  box-shadow: 0 14px 40px -8px rgba(255,95,109,.55);
+  transition: transform .25s, box-shadow .25s;
+}
+.btn:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 20px 50px -8px rgba(255,95,109,.7); }
+.btn::after {
+  content: ""; position: absolute; top: 0; left: -80%; width: 50%; height: 100%;
+  background: linear-gradient(100deg, transparent, rgba(255,255,255,.45), transparent);
+  transform: skewX(-20deg); animation: shine 3.2s infinite;
+}
+@keyframes shine { 0% { left: -80%; } 55%, 100% { left: 130%; } }
+
+.price-line { margin-top: 20px; font-size: 15px; color: rgba(255,255,255,.8); }
+.price-line s { color: rgba(255,255,255,.45); margin-right: 8px; }
+.price-line b { color: var(--amber); font-size: 21px; }
+.trust-row { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 22px; font-size: 12.5px; font-weight: 600; color: rgba(255,255,255,.6); }
+
+/* offer checklist */
+.offer-list { text-align: left; max-width: 380px; margin: 0 auto 28px; display: grid; gap: 11px; }
+.offer-list div { display: flex; gap: 11px; align-items: flex-start; font-size: 14.5px; color: rgba(255,255,255,.88); }
+.offer-list .tick { flex-shrink: 0; width: 21px; height: 21px; border-radius: 50%; background: var(--teal); color: #06231f; display: grid; place-items: center; font-size: 12px; font-weight: 900; margin-top: 1px; }
+
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   COMPARISON (dark spotlight)
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+.compare-sec { background: var(--ink); padding: 80px 0; margin: 70px 0; position: relative; overflow: hidden; }
+.compare-sec::before { content:""; position:absolute; top:-200px; left:50%; transform:translateX(-50%); width:700px; height:500px; background: radial-gradient(circle, rgba(108,77,246,.35), transparent 65%); }
+.compare-sec h2 { position: relative; font-family: var(--font-display); font-weight: 800; color: #fff; text-align: center; font-size: clamp(26px, 5vw, 38px); margin-bottom: 8px; }
+.compare-sec .sub { position: relative; text-align: center; color: rgba(255,255,255,.55); font-size: 15.5px; margin-bottom: 40px; }
+table { position: relative; width: 100%; border-collapse: separate; border-spacing: 0; font-size: 14.5px; }
+th, td { padding: 15px 14px; text-align: center; }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: rgba(255,255,255,.5); font-weight: 700; }
+th.us { color: #fff; }
+td:first-child, th:first-child { text-align: left; color: rgba(255,255,255,.85); font-weight: 600; }
+tr td { border-bottom: 1px solid rgba(255,255,255,.07); color: rgba(255,255,255,.4); }
+td.us { background: rgba(108,77,246,.16); color: #fff; font-weight: 700; border-bottom: 1px solid rgba(108,77,246,.25); }
+td.us:first-child { border-radius: 0; }
+thead th.us { background: var(--violet); border-radius: 14px 14px 0 0; padding-top: 18px; }
+tbody tr:last-child td.us { border-radius: 0 0 14px 14px; padding-bottom: 18px; }
+.yes { color: var(--teal); } .no { color: rgba(255,255,255,.25); }
+
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   REVIEWS (social-comment style)
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+.reviews-sec { padding: 20px 0 10px; }
+.reviews-sec h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(25px, 5vw, 34px); text-align: center; margin-bottom: 6px; }
+.reviews-sec .sub { text-align: center; color: var(--ink-mute); font-size: 15px; margin-bottom: 34px; }
+.reviews-sec .sub b { color: var(--amber); }
+.review {
+  background: #fff; border: 1px solid #ece7de; border-radius: 18px;
+  padding: 20px 22px; margin-bottom: 14px; box-shadow: 0 6px 24px -12px rgba(23,17,31,.08);
+  transition: transform .3s;
+}
+.review:hover { transform: translateY(-3px); }
+.rev-head { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.rev-avatar { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 13px; flex-shrink: 0; }
+.rev-name { font-size: 14.5px; font-weight: 700; }
+.rev-meta { font-size: 12px; color: var(--ink-mute); display: flex; align-items: center; gap: 6px; }
+.verified { color: var(--teal); font-weight: 700; }
+.stars { color: var(--amber); letter-spacing: 2px; font-size: 13px; margin-bottom: 8px; }
+.review p { font-size: 15px; color: var(--ink-soft); }
+.rev-foot { margin-top: 12px; font-size: 12.5px; color: var(--ink-mute); font-weight: 600; display: flex; gap: 18px; }
+.rev-foot span:hover { color: var(--violet); cursor: default; }
+
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   FAQ
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+.faq { padding: 60px 0 30px; }
+.faq h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(25px,5vw,34px); text-align: center; margin-bottom: 30px; }
+.faq-item { border-bottom: 1px solid #ece7de; }
+.faq-q {
+  width: 100%; background: none; border: none; cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  padding: 20px 4px; font-family: var(--font-body); font-size: 16px; font-weight: 700; color: var(--ink); text-align: left;
+}
+.faq-q .plus { flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; border: 1.5px solid #ddd5c8; display: grid; place-items: center; font-weight: 600; color: var(--violet); transition: all .3s; }
+.faq-item.open .plus { background: var(--violet); color: #fff; border-color: var(--violet); transform: rotate(45deg); }
+.faq-a { max-height: 0; overflow: hidden; transition: max-height .4s ease; }
+.faq-a p { padding: 0 4px 20px; font-size: 15px; color: var(--ink-soft); }
+
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   FOOTER + STICKY BAR
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+footer { margin-top: 60px; padding: 40px 0 130px; text-align: center; font-size: 12px; color: var(--ink-mute); line-height: 1.8; }
+footer .disc { max-width: 520px; margin: 14px auto 0; opacity: .75; }
+
+.sticky-cta {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 1000;
+  background: rgba(23,17,31,.92); backdrop-filter: blur(14px);
+  border-top: 1px solid rgba(255,255,255,.1);
+  padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+  display: flex; align-items: center; gap: 14px;
+  transform: translateY(110%); transition: transform .45s cubic-bezier(.2,.8,.2,1);
+}
+.sticky-cta.show { transform: translateY(0); }
+.stick-thumb { width: 46px; height: 46px; border-radius: 12px; flex-shrink: 0; background: linear-gradient(135deg, var(--violet), var(--coral)); position: relative; overflow: hidden; }
+.stick-thumb::before { content:""; position:absolute; inset:0; background: repeating-linear-gradient(90deg, rgba(255,255,255,.25) 0 3px, transparent 3px 8px); }
+.stick-info { flex: 1; min-width: 0; color: #fff; }
+.stick-info b { display: block; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stick-info span { font-size: 12px; color: rgba(255,255,255,.6); font-weight: 600; }
+.stick-info span b { display: inline; color: var(--amber); font-size: 12px; }
+.sticky-cta .btn { padding: 13px 26px; font-size: 14.5px; flex-shrink: 0; }
+
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   REVEAL ANIMATIONS
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s cubic-bezier(.2,.8,.2,1), transform .8s cubic-bezier(.2,.8,.2,1); }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal { opacity: 1; transform: none; }
+}
+@media (max-width: 560px) {
+  .read-stats { display: none; }
+  table { font-size: 12.5px; }
+  th, td { padding: 11px 8px; }
+}
+</style>
+</head>
+<body>
+
+<div id="progress"></div>
+
+<!-- â•â•â• EDIT: announcement offer â•â•â• -->
+<div class="announce">
+  <div class="marquee">
+    <span>ðŸ”¥ <b>TODAY ONLY:</b> BUY 2 GET 1 FREE</span><span>ðŸšš FREE SHIPPING ON ALL ORDERS</span><span>âœ… 30-DAY CALM-BACK GUARANTEE</span><span>â­ 4.9/5 FROM 12,000+ REVIEWS</span>
+    <span>ðŸ”¥ <b>TODAY ONLY:</b> BUY 2 GET 1 FREE</span><span>ðŸšš FREE SHIPPING ON ALL ORDERS</span><span>âœ… 30-DAY CALM-BACK GUARANTEE</span><span>â­ 4.9/5 FROM 12,000+ REVIEWS</span>
+  </div>
+</div>
+
+<article>
+<header class="article-head wrap">
+  <div class="sponsor-tag">Sponsored Wellness Report</div>
+
+  <h1>7 Reasons Why Over 50,000 People Are Sticking These <span class="hl">"Weird Little Strips"</span> on Their Phones</h1>
+
+  <p class="dek">They're silent, discreet, and backed by real focus science. Here's why sensory strips are quietly replacing fidget spinners, stress balls, and $70 meditation apps.</p>
+
+  <div class="byline">
+    <div class="avatar">MR</div>
+    <div class="byline-info">
+      <b>Maya Reeves</b>
+      <span>Wellness Editor Â· <span id="pubdate">Today</span></span>
+    </div>
+    <div class="read-stats">
+      <span>â± 6 min read</span>
+      <span>ðŸ‘ 214k views</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <!-- â•â•â• EDIT: HERO image/GIF. Replace this whole .media div with:
+       <div class="media"><img src="your-hero.gif" alt="..."></div> â•â•â• -->
+  <div class="media tx-ridge reveal">
+    <div class="media-tag">ðŸ“¸ <b>HERO GIF</b> â€” finger gliding slowly across the textured strip</div>
+  </div>
+
+  <div class="intro">
+    <p>You know the feeling. Your leg won't stop bouncing under the desk. You've re-read the same email four times. Your cuticles are destroyed, your nails are bitten to nothing, and your brain feels like 47 browser tabs are open at once.</p>
+    <p>That was me, every single day â€” until a friend pressed a small textured strip into my hand and said <strong>"stick this on your phone and thank me later."</strong></p>
+    <p>I rolled my eyes. Then I tried it. Three weeks later, I've ordered six more packs, my therapist is recommending them to her other clients, and I genuinely can't remember the last time I bit my nails.</p>
+    <p>They're called <strong>sensory strips</strong> â€” and after digging into the science and testing them for 30 days, I completely understand why they've sold out four times. Here's the full breakdown.</p>
+  </div>
+
+  <nav class="toc reveal">
+    <div class="toc-label">Jump to a reason</div>
+    <div class="toc-chips">
+      <a class="chip" href="#r1"><i>1</i>Instant calm</a>
+      <a class="chip" href="#r2"><i>2</i>Totally invisible</a>
+      <a class="chip" href="#r3"><i>3</i>Focus science</a>
+      <a class="chip" href="#r4"><i>4</i>Breaks bad habits</a>
+      <a class="chip" href="#r5"><i>5</i>Outlasts fidget toys</a>
+      <a class="chip" href="#r6"><i>6</i>50,000+ fans</a>
+      <a class="chip" href="#r7"><i>7</i>Zero risk</a>
+    </div>
+  </nav>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â• REASON 1 â•â•â•â•â•â•â•â•â•â•â• -->
+  <section class="reason" id="r1">
+    <div class="num">01</div>
+    <h2 class="reveal">It calms your nervous system <em>in under 30 seconds</em></h2>
+    <div class="media tx-dot reveal"><div class="media-tag">ðŸ“¸ <b>GIF</b> â€” close-up of textured surface under fingertip</div></div>
+    <p class="reveal">Here's what most people don't know: anxiety isn't just in your head â€” it lives in your body. And the fastest way to interrupt it isn't thinking differently. It's <strong>touching something</strong>.</p>
+    <p class="reveal">Therapists call it "tactile grounding." The ridged, satisfying texture gives your nervous system a physical anchor, pulling your brain out of the spiral and back into the present moment. It's the same principle behind the famous "5-4-3-2-1" technique â€” except you don't have to remember anything. Your fingers do it automatically.</p>
+    <div class="stat-row reveal">
+      <div class="stat-pill">âš¡ Calms in <b>~30 sec</b></div>
+      <div class="stat-pill">ðŸ§  Tactile grounding</div>
+      <div class="stat-pill">ðŸ™… No app required</div>
+    </div>
+    <div class="pull reveal">"It's like a mute button for my anxiety. I rub the strip and my shoulders literally drop." â€” verified customer</div>
+  </section>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â• REASON 2 â•â•â•â•â•â•â•â•â•â•â• -->
+  <section class="reason" id="r2">
+    <div class="num">02</div>
+    <h2 class="reveal">It's the only fidget tool <em>nobody can see</em></h2>
+    <div class="media tx-wave reveal"><div class="media-tag">ðŸ“¸ <b>PHOTO</b> â€” strip on phone back, in a meeting setting</div></div>
+    <p class="reveal">Let's be honest â€” pulling out a fidget spinner in a board meeting isn't happening. And squeezing a neon stress ball during a first date? Hard pass.</p>
+    <p class="reveal">Sensory strips are <strong>paper-thin and stick directly to the back of your phone</strong>, laptop, tablet, or desk edge. They're completely silent â€” no clicking, no whirring, no squeaking. You can calm yourself in a job interview, an exam hall, or a wedding, and the person sitting next to you will never know.</p>
+    <div class="stat-row reveal">
+      <div class="stat-pill">ðŸ¤« <b>0 decibels</b> â€” truly silent</div>
+      <div class="stat-pill">ðŸ“ Thinner than a coin</div>
+      <div class="stat-pill">ðŸ“± Sticks to any surface</div>
+    </div>
+  </section>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â• REASON 3 â•â•â•â•â•â•â•â•â•â•â• -->
+  <section class="reason" id="r3">
+    <div class="num">03</div>
+    <h2 class="reveal">It's backed by real focus science <em>(not TikTok hype)</em></h2>
+    <div class="media tx-grid reveal"><div class="media-tag">ðŸ“¸ <b>PHOTO</b> â€” student using strip while studying</div></div>
+    <p class="reveal">This is the part that surprised me most. Research on attention shows that small, repetitive tactile movements can actually <strong>improve concentration</strong> â€” especially for ADHD brains.</p>
+    <p class="reveal">The idea: your restless energy needs somewhere to go. When you give it a quiet physical outlet (like gliding a finger across a textured strip), your brain stops hunting for distractions and locks onto the task in front of you. It's why doodlers remember more of meetings and why you think better on walks.</p>
+    <p class="reveal">Sensory strips are basically that principle, <strong>engineered into a 4-inch sticker</strong>.</p>
+    <div class="stat-row reveal">
+      <div class="stat-pill">ðŸ“ˆ Better sustained attention</div>
+      <div class="stat-pill">ðŸ§© ADHD-friendly design</div>
+      <div class="stat-pill">ðŸŽ“ Loved by students</div>
+    </div>
+  </section>
+</div>
+
+<!-- â•â•â• MID CTA â•â•â• -->
+<div class="wrap-wide">
+  <div class="cta reveal">
+    <div class="timer">â³ Today's deal ends in <span class="t-num" data-countdown>04:23:51</span></div>
+    <h3>Reading This While Fidgeting?<br>That's Your Sign.</h3>
+    <p>Join 50,000+ people who stopped white-knuckling their stress. Buy 2, get 1 FREE â€” today only.</p>
+    <a href="YOUR_PRODUCT_LINK" class="btn">Get My Strips â€” 50% OFF â†’</a>
+    <div class="price-line"><s>$39.95</s> <b>$19.95</b> &nbsp;Â·&nbsp; Bundle &amp; save more</div>
+    <div class="trust-row"><span>âœ… 30-Day Guarantee</span><span>ðŸšš Free Shipping</span><span>ðŸ”’ Secure Checkout</span></div>
+  </div>
+</div>
+
+<div class="wrap">
+  <!-- â•â•â•â•â•â•â•â•â•â•â• REASON 4 â•â•â•â•â•â•â•â•â•â•â• -->
+  <section class="reason" id="r4">
+    <div class="num">04</div>
+    <h2 class="reveal">It breaks the habits <em>you're embarrassed about</em></h2>
+    <div class="media tx-lava reveal"><div class="media-tag">ðŸ“¸ <b>PHOTO</b> â€” before/after: bitten nails â†’ healthy hands</div></div>
+    <p class="reveal">Nail biting. Cuticle picking. Hair twirling. Doom-scrolling until 2am. These aren't character flaws â€” they're your hands searching for sensory input and finding the <strong>worst possible outlet</strong>.</p>
+    <p class="reveal">Behavioral therapists use something called a "competing response": you can't pick at your cuticles if your fingers are busy doing something else that's equally satisfying. The textured glide of a sensory strip hits the same reward loop â€” <strong>minus the bleeding cuticles and regret</strong>.</p>
+    <p class="reveal">Thousands of reviewers say the same thing: they didn't even notice they'd stopped. Their hands just... found something better to do.</p>
+    <div class="pull reveal">"I've bitten my nails for 22 years. Three weeks with these strips and I have actual nails for the first time since middle school."</div>
+  </section>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â• REASON 5 â•â•â•â•â•â•â•â•â•â•â• -->
+  <section class="reason" id="r5">
+    <div class="num">05</div>
+    <h2 class="reveal">It outlives every fidget toy <em>you've ever bought</em></h2>
+    <div class="media tx-galaxy reveal"><div class="media-tag">ðŸ“¸ <b>PHOTO</b> â€” strip being rinsed under water / restuck</div></div>
+    <p class="reveal">No batteries. No moving parts. Nothing to charge, lose, or break. Each strip is <strong>water-resistant, washable, and re-stickable hundreds of times</strong> â€” peel it off your old phone case, slap it on the new one, and it grips like day one.</p>
+    <p class="reveal">Meanwhile, the average fidget toy ends up in a drawer within a month. These stay on the device you already carry everywhere â€” which is exactly why they actually get used.</p>
+    <div class="stat-row reveal">
+      <div class="stat-pill">â™»ï¸ <b>500+</b> resticks</div>
+      <div class="stat-pill">ðŸ’§ Water-resistant</div>
+      <div class="stat-pill">ðŸ”‹ No batteries, ever</div>
+    </div>
+  </section>
+</div>
+
+<!-- â•â•â• COMPARISON TABLE â•â•â• -->
+<section class="compare-sec">
+  <div class="wrap-wide">
+    <h2 class="reveal">The Honest Comparison</h2>
+    <p class="sub reveal">We tested them all. It wasn't close.</p>
+    <div style="overflow-x:auto;" class="reveal">
+      <table>
+        <thead>
+          <tr><th></th><th class="us">Sensory Strips</th><th>Fidget Spinner</th><th>Stress Ball</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Completely silent</td><td class="us"><span class="yes">âœ“</span></td><td><span class="no">âœ—</span></td><td><span class="no">âœ—</span></td></tr>
+          <tr><td>Invisible in meetings/class</td><td class="us"><span class="yes">âœ“</span></td><td><span class="no">âœ—</span></td><td><span class="no">âœ—</span></td></tr>
+          <tr><td>Always with you (on your phone)</td><td class="us"><span class="yes">âœ“</span></td><td><span class="no">âœ—</span></td><td><span class="no">âœ—</span></td></tr>
+          <tr><td>No batteries or parts</td><td class="us"><span class="yes">âœ“</span></td><td><span class="no">âœ—</span></td><td><span class="yes" style="color:rgba(255,255,255,.5)">âœ“</span></td></tr>
+          <tr><td>Therapist-recommended</td><td class="us"><span class="yes">âœ“</span></td><td><span class="no">âœ—</span></td><td><span class="yes" style="color:rgba(255,255,255,.5)">âœ“</span></td></tr>
+          <tr><td>Washable &amp; reusable</td><td class="us"><span class="yes">âœ“</span></td><td><span class="no">âœ—</span></td><td><span class="no">âœ—</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <!-- â•â•â•â•â•â•â•â•â•â•â• REASON 6 â•â•â•â•â•â•â•â•â•â•â• -->
+  <section class="reason" id="r6">
+    <div class="num">06</div>
+    <h2 class="reveal">Therapists, teachers &amp; <em>50,000+ customers</em> swear by them</h2>
+    <div class="media tx-ridge reveal"><div class="media-tag">ðŸ“¸ <b>PHOTO</b> â€” collage of customer photos / UGC</div></div>
+    <p class="reveal">This isn't a one-week TikTok trend. Sensory strips have been quietly recommended in <strong>therapy offices, occupational therapy sessions, and classrooms</strong> for years â€” the internet just finally caught on.</p>
+    <p class="reveal">Teachers hand them out to restless students. Parents stick them on tablets for anxious kids. Nurses keep them on their badge reels through 12-hour shifts. With a <strong>4.9-star average across 12,000+ reviews</strong>, the verdict is in.</p>
+    <div class="stat-row reveal">
+      <div class="stat-pill">â­ <b>4.9/5</b> average rating</div>
+      <div class="stat-pill">ðŸ“¦ 50,000+ orders shipped</div>
+      <div class="stat-pill">ðŸ« Classroom-approved</div>
+    </div>
+  </section>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â• REASON 7 â•â•â•â•â•â•â•â•â•â•â• -->
+  <section class="reason" id="r7">
+    <div class="num">07</div>
+    <h2 class="reveal">You can try them <em>100% risk-free</em> (today, they're 50% off)</h2>
+    <div class="media tx-dot reveal"><div class="media-tag">ðŸ“¸ <b>PHOTO</b> â€” the full pack / bundle flat-lay</div></div>
+    <p class="reveal">Here's the deal: the makers are so confident you'll love them that every order comes with a <strong>30-day "Calm-Back" Guarantee</strong>. Use them for a full month. If you don't feel noticeably calmer and more focused, email them for a full refund â€” no questions, no return shipping, no hassle.</p>
+    <p class="reveal">And right now, they're running a <strong>Buy 2, Get 1 FREE</strong> sale with free shipping. That's one for your phone, one for your laptop, and one for... honestly, you'll find a spot. Everyone does.</p>
+    <p class="reveal"><strong>Fair warning:</strong> they've sold out four times this year, and the current batch is already moving fast.</p>
+  </section>
+</div>
+
+<!-- â•â•â• FINAL CTA â•â•â• -->
+<div class="wrap-wide">
+  <div class="cta reveal" id="final-cta">
+    <div class="timer">â³ Offer expires in <span class="t-num" data-countdown>04:23:51</span></div>
+    <h3>Your Calmer, More Focused Brain<br>Is One Sticker Away</h3>
+    <p>Here's everything you get today:</p>
+    <div class="offer-list">
+      <div><span class="tick">âœ“</span> 3Ã— Sensory Strips in best-selling textures (Buy 2 Get 1 FREE)</div>
+      <div><span class="tick">âœ“</span> FREE shipping, tracked to your door</div>
+      <div><span class="tick">âœ“</span> FREE "Calm Techniques" digital guide ($19 value)</div>
+      <div><span class="tick">âœ“</span> 30-Day Calm-Back Guarantee â€” love them or it's free</div>
+    </div>
+    <a href="YOUR_PRODUCT_LINK" class="btn">Claim 50% OFF Now â†’</a>
+    <div class="price-line"><s>$39.95</s> <b>$19.95</b></div>
+    <div class="trust-row"><span>ðŸ”’ 256-bit SSL Secure</span><span>ðŸ’³ All major cards</span><span>â†©ï¸ 30-day returns</span></div>
+  </div>
+</div>
+
+<!-- â•â•â• REVIEWS â•â•â• -->
+<section class="reviews-sec wrap">
+  <h2 class="reveal">12,000+ Five-Star Reviews</h2>
+  <p class="sub reveal">Rated <b>â˜… 4.9/5</b> â€” here's what showed up in our inbox this week</p>
+
+  <div class="review reveal">
+    <div class="rev-head">
+      <div class="rev-avatar" style="background:linear-gradient(135deg,#6c4df6,#9d7bff)">SM</div>
+      <div><div class="rev-name">Sarah M.</div><div class="rev-meta"><span class="verified">âœ“ Verified Buyer</span> Â· 2 days ago</div></div>
+    </div>
+    <div class="stars">â˜…â˜…â˜…â˜…â˜…</div>
+    <p>I have ADHD and lectures used to be torture. I stuck one on my laptop and my focus has honestly doubled. My professor asked what changed ðŸ˜‚</p>
+    <div class="rev-foot"><span>ðŸ‘ Helpful (214)</span><span>ðŸ’¬ Reply</span></div>
+  </div>
+
+  <div class="review reveal">
+    <div class="rev-head">
+      <div class="rev-avatar" style="background:linear-gradient(135deg,#ff5f6d,#ffb020)">JT</div>
+      <div><div class="rev-name">James T.</div><div class="rev-meta"><span class="verified">âœ“ Verified Buyer</span> Â· 4 days ago</div></div>
+    </div>
+    <div class="stars">â˜…â˜…â˜…â˜…â˜…</div>
+    <p>Bought these for my anxious 10-year-old. She keeps one on her tablet and it helps her self-soothe without anyone at school noticing. Her teacher just ordered a classroom pack.</p>
+    <div class="rev-foot"><span>ðŸ‘ Helpful (189)</span><span>ðŸ’¬ Reply</span></div>
+  </div>
+
+  <div class="review reveal">
+    <div class="rev-head">
+      <div class="rev-avatar" style="background:linear-gradient(135deg,#19c8b4,#0e8fa8)">PK</div>
+      <div><div class="rev-name">Priya K.</div><div class="rev-meta"><span class="verified">âœ“ Verified Buyer</span> Â· 1 week ago</div></div>
+    </div>
+    <div class="stars">â˜…â˜…â˜…â˜…â˜…</div>
+    <p>Was 100% skeptical. But the texture is SO satisfying and I've completely stopped picking at my cuticles in meetings. My hands are healing for the first time in years.</p>
+    <div class="rev-foot"><span>ðŸ‘ Helpful (156)</span><span>ðŸ’¬ Reply</span></div>
+  </div>
+
+  <div class="review reveal">
+    <div class="rev-head">
+      <div class="rev-avatar" style="background:linear-gradient(135deg,#2b2350,#6c4df6)">DR</div>
+      <div><div class="rev-name">Daniel R.</div><div class="rev-meta"><span class="verified">âœ“ Verified Buyer</span> Â· 1 week ago</div></div>
+    </div>
+    <div class="stars">â˜…â˜…â˜…â˜…â˜…</div>
+    <p>ER nurse here. 12-hour shifts, non-stop chaos. I have one on my badge reel and one on my phone. It's the small thing keeping me sane. Restuck it 10+ times and it still grips perfectly.</p>
+    <div class="rev-foot"><span>ðŸ‘ Helpful (243)</span><span>ðŸ’¬ Reply</span></div>
+  </div>
+</section>
+
+<!-- â•â•â• FAQ â•â•â• -->
+<section class="faq wrap">
+  <h2 class="reveal">Still Thinking It Over?</h2>
+
+  <div class="faq-item reveal">
+    <button class="faq-q">Do they actually stick well? Will one fall off my phone? <span class="plus">+</span></button>
+    <div class="faq-a"><p>Yes â€” each strip uses a reusable adhesive rated for 500+ resticks. It grips firmly on phones, laptops, desks, and cases, removes cleanly with zero residue, and a quick rinse with water restores full stickiness.</p></div>
+  </div>
+  <div class="faq-item reveal">
+    <button class="faq-q">Are they really silent? Can I use them in class or meetings? <span class="plus">+</span></button>
+    <div class="faq-a"><p>Completely silent â€” there are no moving parts at all. That's the whole point: full sensory relief with zero sound, so nobody around you will ever notice.</p></div>
+  </div>
+  <div class="faq-item reveal">
+    <button class="faq-q">Which texture should I choose? <span class="plus">+</span></button>
+    <div class="faq-a"><p>Most people start with the variety pack (one of each texture) â€” the ridged "Calm" strip is the crowd favorite for anxiety, while the bumpy "Focus" texture is preferred by ADHD reviewers. With Buy 2 Get 1 Free, you can try them all.</p></div>
+  </div>
+  <div class="faq-item reveal">
+    <button class="faq-q">What if they don't work for me? <span class="plus">+</span></button>
+    <div class="faq-a"><p>Every order is covered by the 30-Day Calm-Back Guarantee. Use them for a full month â€” if you're not feeling calmer and more focused, email support for a full refund. No return shipping, no questions asked.</p></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b>HiStripsâ„¢</b> Â· Wellness, simplified.
+    <p class="disc">This is an advertisement and not an actual news article, blog, or consumer protection update. Results described may not be typical and individual experiences may vary. These statements have not been evaluated by the FDA; this product is not intended to diagnose, treat, cure, or prevent any disease. Â© 2025 All rights reserved.</p>
+  </div>
+</footer>
+</article>
+
+<!-- â•â•â• STICKY MOBILE CTA â•â•â• -->
+<div class="sticky-cta" id="stickyCta">
+  <div class="stick-thumb"></div>
+  <div class="stick-info">
+    <b>Sensory Strips â€” 3 Pack</b>
+    <span><s style="opacity:.5">$39.95</s> <b>$19.95</b> Â· ends <span data-countdown-short>23:59</span></span>
+  </div>
+  <a href="YOUR_PRODUCT_LINK" class="btn">Get 50% OFF</a>
+</div>
+
+<script>
+/* â”€â”€ Reading progress bar â”€â”€ */
+const bar = document.getElementById('progress');
+addEventListener('scroll', () => {
+  const h = document.documentElement;
+  bar.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + '%';
+}, { passive: true });
+
+/* â”€â”€ Scroll reveal â”€â”€ */
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+}), { threshold: .12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* â”€â”€ Sticky CTA after hero â”€â”€ */
+const sticky = document.getElementById('stickyCta');
+addEventListener('scroll', () => sticky.classList.toggle('show', scrollY > 900), { passive: true });
+
+/* â”€â”€ Evergreen countdown â†’ midnight local â”€â”€ */
+function tick() {
+  const now = new Date(), end = new Date();
+  end.setHours(23, 59, 59, 999);
+  let d = Math.max(0, end - now);
+  const h = String(Math.floor(d / 36e5)).padStart(2, '0'),
+        m = String(Math.floor(d % 36e5 / 6e4)).padStart(2, '0'),
+        s = String(Math.floor(d % 6e4 / 1e3)).padStart(2, '0');
+  document.querySelectorAll('[data-countdown]').forEach(el => el.textContent = `${h}:${m}:${s}`);
+  document.querySelectorAll('[data-countdown-short]').forEach(el => el.textContent = `${h}:${m}`);
+}
+tick(); setInterval(tick, 1000);
+
+/* â”€â”€ FAQ accordion â”€â”€ */
+document.querySelectorAll('.faq-q').forEach(btn => btn.addEventListener('click', () => {
+  const item = btn.parentElement, ans = item.querySelector('.faq-a'), open = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => { i.classList.remove('open'); i.querySelector('.faq-a').style.maxHeight = null; });
+  if (!open) { item.classList.add('open'); ans.style.maxHeight = ans.scrollHeight + 'px'; }
+}));
+
+/* â”€â”€ Auto date in byline â”€â”€ */
+document.getElementById('pubdate').textContent =
+  new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+</script>
+</body>
+</html>
